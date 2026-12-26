@@ -1,40 +1,74 @@
-
-# Cloud-Based Static Website Hosting
+# CloudSpace – Cloud-Based Static Website Hosting Platform
 
 ## Project Overview
-CloudSpace is a cloud-based static website hosting project developed using HTML, CSS, and JavaScript.
 
-The project demonstrates how static website files can be hosted on a cloud platform and accessed through a public internet URL.
+CloudSpace is a cloud-based static website hosting platform developed using Python, Flask, HTML, CSS, and JavaScript.
+
+It allows users to upload their static website as a ZIP file, publish it, and access it through a unique public URL.
 
 ## Objectives
-- To develop a responsive static website.
-- To understand cloud hosting technology.
-- To publish website files using GitHub Pages.
-- To make the website accessible worldwide.
+
+- To understand cloud-based website hosting.
+- To develop a simple website publishing platform.
+- To enable ZIP-based website uploads.
+- To generate unique URLs for published websites.
+- To understand Flask application deployment.
 
 ## Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
+- Python
+- Flask
+- SQLite
 - GitHub
 - GitHub Pages
+- PythonAnywhere
 
-## Project Features
-- Modern dark blue user interface.
-- Responsive website design.
-- Home, About, Features and Contact sections.
-- Interactive navigation menu.
-- Public website access through cloud hosting.
+## Key Features
 
-## Deployment Process
-1. Develop the website using VS Code.
-2. Create a GitHub repository.
-3. Upload HTML, CSS and JavaScript files.
-4. Enable GitHub Pages.
-5. Access the website using the generated public URL.
+- Website name entry.
+- ZIP file upload.
+- Automatic `index.html` validation.
+- File type and archive validation.
+- Unique website ID generation.
+- Website details stored using SQLite.
+- Published websites listing.
+- Individual website access through unique URLs.
 
-## Live Website
-https://Dharshini-tech26.github.io/CloudSpace_Project/
+## How It Works
+
+1. User enters a website name.
+2. User uploads a ZIP file containing website files.
+3. The application validates the ZIP file.
+4. Valid files are extracted and stored.
+5. Website information is saved in SQLite.
+6. A unique URL is generated for the website.
+7. Users can visit the published website through that URL.
+
+## Deployment
+
+**Informational Website:** GitHub Pages
+
+**Hosting Application:** PythonAnywhere
+
+## Live Links
+
+**CloudSpace Hosting Platform:**
+
+https://dharshini07.pythonanywhere.com/
+
+**Informational Website:**
+
+https://dharshini-tech26.github.io/CloudSpace_Project/
+
+**GitHub Repository:**
+
+https://github.com/Dharshini-tech26/CloudSpace_Project
 
 ## Conclusion
-This project demonstrates the basic process of static website development and cloud hosting using GitHub Pages. It provides practical knowledge of website deployment and cloud technology.
+
+CloudSpace demonstrates the development and deployment of a static website hosting platform. It provides practical experience with Flask, database management, file handling, and cloud application deployment.
+
+*Note: This is an educational prototype and not a production-grade public hosting service.*
